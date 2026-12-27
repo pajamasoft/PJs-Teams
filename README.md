@@ -10,7 +10,12 @@ Create Teams with your Friends to Claim Land, manage Ranks, and more!
 - Intuitive, feature-rich GUI for all players
 
 ## Commands
-/teams - Main command, opens the GUI
+| Command | Description |
+| --- | --- |
+| /teams | Main command (opens the Teams GUI) |
+| /teams invite {player} | Sends a Team invite to the specified player |
+| /teams accept | Accepts a pending Team invite that was sent to you |
+| /teams decline | Declines a pending Team invite that was sent to you |
 
 # GUI Tutorial
 
@@ -31,19 +36,27 @@ Create Teams with your Friends to Claim Land, manage Ranks, and more!
 #### Team Territory
 
 #### Territory Power-Ups
+Territory power-ups are special boosts that apply to all land claimed by a team. Each power-up can be toggled on or off
 ##### Dragon Warning
 When an outsider steps onto your territory, they will be greeted with a loud dragon roar.
 ##### Silent Alarm
 If a player from another team enters your territory, your team members will be privately notified.
 ##### Fireproof
-Fire 
+Prevents fire from spreading on team territory.
 ##### Jump Boost
+Gain permanent jump boost when on team territory.
 ##### Night Vision
+Gain permanent night vision when on team territory.
 ##### Anti-Starvation
+Entering team territory will restore hunger.
 ##### MobGuard
+Prevents monsters from spawning on team territory.
 ##### Healing
+Gain permanent regeneration when on team territory.
 ##### Speed
+Gain permanent swiftness when on team territory.
 ##### Strength
+Gain permanent strength when on team territory.
 
 #### Team Settings
 ##### Manage Team Appearance
@@ -59,6 +72,4 @@ Town Warps are a way to show
 ### PJ's Enchants
 ### PJ's Mechanics
 ### PJ's Monsters
-
-<img width="721" height="374" alt="image" src="https://github.com/user-attachments/assets/83d89049-9f33-44a7-ab11-c69883576e49" />
 
