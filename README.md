@@ -14,13 +14,14 @@
 [pearl]: https://github.com/user-attachments/assets/79c7baf1-9ed0-4211-bb5f-61a187ddfec6
 [myteam]: https://github.com/user-attachments/assets/862a95dd-b656-4821-ad67-f2e8fd0ab0e7
 [anvil]: https://github.com/user-attachments/assets/2d3d2bb7-e23a-4c68-a521-e4ab73e173c0
+[title]: https://github.com/user-attachments/assets/88c20c26-208d-477d-9fd5-f8684a2b5cd9
 
 
 
 
 
 
-# PJ's Teams
+![PJ's Teams][title]
 Create Teams with your Friends to Claim Land, manage Ranks, and more!
 
 ## Features
