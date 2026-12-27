@@ -1,3 +1,25 @@
+[banner]: https://github.com/user-attachments/assets/b30d7ccf-3759-44e0-b83d-dcdde0175800
+[dragon]: https://github.com/user-attachments/assets/0bf97da0-8a84-4679-9088-eab6820163e7
+[jump]: https://github.com/user-attachments/assets/5a93877a-b81f-4b1e-8c7a-bbfb4536b81f
+[carrot]: https://github.com/user-attachments/assets/68ede7e5-2910-4cba-88ee-846285252bb7
+[blaze]: https://github.com/user-attachments/assets/4dfabf7a-781d-48e7-a498-cda7872f27b5
+[chicken]: https://github.com/user-attachments/assets/1cfec730-d638-4e74-8cd6-62a49b178f0f
+[sculk]: https://github.com/user-attachments/assets/6629549b-11fd-48e5-8270-656e5b7ca298
+[spawner]: https://github.com/user-attachments/assets/a673d52a-06a8-4c49-93e0-6d9024bdd049
+[apple]: https://github.com/user-attachments/assets/6e41dfc4-ce17-41c0-aa37-3e56c3948b09
+[note]: https://github.com/user-attachments/assets/3e1c2e92-7887-479a-993a-65152fd9a5e6
+[boots]: https://github.com/user-attachments/assets/6f8819b9-7283-4032-9abd-54d547f5af5b
+[sword]: https://github.com/user-attachments/assets/b38b3ca3-59d9-4a42-8855-e64a3ed2f0b4
+[map]: https://github.com/user-attachments/assets/3047425e-70c6-456b-802a-dc1cf114cd46
+[pearl]: https://github.com/user-attachments/assets/79c7baf1-9ed0-4211-bb5f-61a187ddfec6
+[myteam]: https://github.com/user-attachments/assets/862a95dd-b656-4821-ad67-f2e8fd0ab0e7
+[anvil]: https://github.com/user-attachments/assets/2d3d2bb7-e23a-4c68-a521-e4ab73e173c0
+
+
+
+
+
+
 # PJ's Teams
 Create Teams with your Friends to Claim Land, manage Ranks, and more!
 
@@ -16,54 +38,66 @@ Create Teams with your Friends to Claim Land, manage Ranks, and more!
 | /teams invite {player} | Sends a Team invite to the specified player |
 | /teams accept | Accepts a pending Team invite that was sent to you |
 | /teams decline | Declines a pending Team invite that was sent to you |
+| /teams claim | Claim the chunk you are standing in |
 
-# GUI Tutorial
+## Quick-Start Guide
+### 1. Create a Team
+- Open the Teams Main Menu with /teams
+- Click on the ![][anvil] icon to initiate team creation
+- Type the name of your new Team in chat
 
-## Main Menu
+### 2. Claim your Territory
+- Physically stand in a chunk you want to claim (Press **F3+G** to view chunk borders)
+- Claim the chunk in any of these three ways:
+     - Go to the **Territory Map** and click on your **character icon**
+     - OR Go to **My Team > Team Territory** and click on the **Claim Current Territory** icon on the bottom
+     - OR Type /teams claim
 
-### Team List
+# In-Game Menu Guide
 
-### Territory Map
+# Main Menu
 
-### Create Team
+## Territory Map
 
-### My Team
+## Create Team
 
-#### Team Members
+# ![My Team][myteam]
 
-#### Team Warps
+## Team Members
 
-#### Team Territory
+## ![][pearl] Team Warps ![][pearl]
 
-#### Territory Power-Ups
+## ![][map] Team Territory ![][map]
+
+## ![][sculk] Territory Power-Ups ![][sculk]
 Territory power-ups are special boosts that apply to all land claimed by a team. Each power-up can be toggled on or off
-##### Dragon Warning
+#### ![][dragon] Dragon Warning ![][dragon]
 When an outsider steps onto your territory, they will be greeted with a loud dragon roar.
-##### Silent Alarm
+#### ![][note] Silent Alarm ![][note]
 If a player from another team enters your territory, your team members will be privately notified.
-##### Fireproof
+#### ![][blaze] Fireproof ![][blaze]
 Prevents fire from spreading on team territory.
-##### Jump Boost
+#### ![][jump] Jump Boost ![][jump]
 Gain permanent jump boost when on team territory.
-##### Night Vision
+#### ![][carrot] Night Vision ![][carrot]
 Gain permanent night vision when on team territory.
-##### Anti-Starvation
+#### ![][chicken] Anti-Starvation ![][chicken]
 Entering team territory will restore hunger.
-##### MobGuard
+#### ![][spawner] MobGuard ![][spawner]
 Prevents monsters from spawning on team territory.
-##### Healing
+#### ![][apple] Healing ![][apple]
 Gain permanent regeneration when on team territory.
-##### Speed
+#### ![][boots] Speed ![][boots]
 Gain permanent swiftness when on team territory.
-##### Strength
+#### ![][sword] Strength ![][sword]
 Gain permanent strength when on team territory.
 
-#### Team Settings
-##### Manage Team Appearance
-##### Manage Ranks
+### Team Settings
+#### Manage Team Appearance
+#### Manage Ranks
 
 
-### Town Warps
+## Town Warps
 Town Warps are a way to show
 
 
