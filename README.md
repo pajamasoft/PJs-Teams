@@ -34,10 +34,13 @@
 [ironhelmet]: https://github.com/user-attachments/assets/893d43c6-d0e1-4480-a3fd-75ca792d1641
 [book]: https://github.com/user-attachments/assets/45d76728-56db-4fac-b38a-70aeab8e7d79
 [nametag]: https://github.com/user-attachments/assets/9253e87d-e09a-4dc1-927d-28d88337925a
+[door]: https://github.com/user-attachments/assets/a9b693e9-9e3a-472f-9f0b-ffeaf3a3b27e
+[leatherhat]: https://github.com/user-attachments/assets/9b2329ee-88c8-43b4-955c-8c457a76dfb9
 
 
 ![PJ's Teams][title]
 Robust Teams system to help your players safely protect and share their builds for better SMP communities.
+###### * No generative AI was used in the creation, design, or documentation of this project.
 
 ## Features
 - Make teams with customizable names and banners
@@ -73,9 +76,9 @@ Robust Teams system to help your players safely protect and share their builds f
 
 # ![][chestplate] Main Menu ![][chestplate]
 The Main Menu hosts a list of all teams on the server and has buttons to access the other Teams features.
-<p align="center">
 
-<img width="880" height="633" alt="image" src="https://github.com/user-attachments/assets/8dec29a2-5760-4e16-9ce1-b0c51cf4d649" />
+<p align="center">
+<img width="587" height="422" alt="image" src="https://github.com/user-attachments/assets/8dec29a2-5760-4e16-9ce1-b0c51cf4d649" />
 
 
 ## ![][map] Territory Map ![][map]
@@ -108,10 +111,18 @@ This is the main menu for your own team. This is where you can view your team's 
 
 
 ## ![][head] Team Members ![][head]
+This menu allows you to view and manage individual members. Team members with the proper permissions can use this menu to promote or remove members.
+<p align="center">
+<img width="1056" height="760" alt="image" src="https://github.com/user-attachments/assets/22104e75-3caf-419d-91eb-66356fe9ed07" />
+
 
 ## ![][pearl] Team Warps ![][pearl]
 
 ## ![][map] Team Territory ![][map]
+The Team Territory menu lets you view and manage all of your team's claimed chunks. Each entry will show the coordinates of the chunk, as well as an icon based on the biome it is in. This menu can be used to claim/unclaim chunks, as well as to upgrade your team's maximum territory size.
+<p align="center">
+<img width="732" height="372" alt="image" src="https://github.com/user-attachments/assets/7c059e2b-b97e-4863-860b-7f52727a351b" />
+
 
 ## ![][sculk] Territory Power-Ups ![][sculk]
 Territory power-ups are special boosts that apply to all land claimed by a team. Each power-up can be toggled on or off
@@ -129,8 +140,8 @@ Territory power-ups are special boosts that apply to all land claimed by a team.
 | Strength | ![][sword] | Gain permanent strength when on team territory. | 1,500 |
 
 ## ![][feather] Team Chat ![][feather]
-
-| Chat Mode | Who's Included | Appearance |
+Team Chat allows you to keep your chats private from other teams on the server. You can cycle through different chat modes depending on who you want to see your messages.
+| Chat Mode | Who Can Receive Your Chats | Appearance |
 | --- | --- | --- |
 | Global | All players on the server | Standard chat. |
 | Team | All team members | |
@@ -140,21 +151,37 @@ Territory power-ups are special boosts that apply to all land claimed by a team.
 
 ### ![][bluedye] Manage Team Appearance ![][bluedye]
 There are three attributes you can customize about your team's appearance:
-1. Name ![][nametag]
-2. Description ![][book]
-3. Banner ![][banneritem]
+| Attribute | Icon | Description |
+| --- | --- | --- |
+| Name | ![][nametag] | Name of your team |
+| Description | ![][book] | Tagline of your team in the Team's Menu |
+| Banner | ![][banneritem] | Your team banner in the Team's Menu and on the Territory Map |
+
 
 Members with team edit permission can change these values at any time. To change your team banner design, you must be able to craft it on your own.
 
+
 ### ![][ironhelmet] Team Ranks ![][ironhelmet]
 Team Ranks are a way for team admins to organize their players based on team permissions and colored labels. Ranks can have the following custom attributes:
-| Attribute | Description |
-| --- | --- |
-| Name | Custom name in the menu and team chat |
-| Color | Custom color for rank name in menu and team chat |
-| Icon | Custom icon in the menu |
-| Permissions | Custom group of permissions per-rank |
-| Default Status | Whether or not this rank is the default rank for new members |
+| Attribute | Icon | Description |
+| --- | --- | --- |
+| Name | ![][nametag] | Custom name in the menu and team chat |
+| Color | Your rank color | Custom color for rank name in menu and team chat |
+| Icon | Your rank icon | Custom icon in the menu |
+| Permissions | ![][door] | Custom group of permissions per-rank |
+| Default Status | ![][leatherhat] | Whether or not this rank is the default rank for new members |
+
+<p align="center">
+     <img width="528" height="383" alt="image" src="https://github.com/user-attachments/assets/e70b8288-579f-4399-819c-46a67339d258" />
+<p align="center">
+     Manage Ranks Menu
+
+### 
+<p align="center">
+     <img width="528" height="381" alt="image" src="https://github.com/user-attachments/assets/88a7a79a-57ab-4785-819e-f33d7fb553e3" />
+<p align="center">
+     Edit Ranks Menu
+
 
 #### Default Ranks
 | Rank | Description | Permissions |
