@@ -137,20 +137,20 @@ Territory power-ups are special boosts that apply to all land claimed by a team.
 #### Permissions
 | Permission | Icon | Description |
 | --- | --- | --- |
-| Create Warp | | |
-| Create Town Warp | | |
-| Edit Town Warp | | |
-| Manage Warp | | |
-| Edit Team | | |
-| Remove Claim | | |
-| Claim | | |
-| Remove Members | | |
-| Invite Members | | |
-| Promote Members | | |
-| Toggle Power-Up | | |
-| Important Chat | | |
-| Silent Alarm | | |
-| Private Chat | | |
+| Claim | ![][map] | |
+| Create Town Warp | ![][bell] | |
+| Create Warp | ![][pearl] | |
+| Edit Team | ![][settings] | |
+| Edit Town Warp | ![][torch] | |
+| Important Chat | ![][redstone] | |
+| Invite Members | ![][boat] | |
+| Manage Warp | ![][portal] | |
+| Private Chat | ![][tripwire] | |
+| Promote Members | ![][helmet] | |
+| Remove Claim | ![][shovel] | |
+| Remove Members | ![][mangrove] | |
+| Silent Alarm | ![][note] | |
+| Toggle Power-Up | ![][repeater] | |
 
 
 ## Town Warps
