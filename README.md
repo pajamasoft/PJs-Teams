@@ -12,9 +12,14 @@
 [sword]: https://github.com/user-attachments/assets/b38b3ca3-59d9-4a42-8855-e64a3ed2f0b4
 [map]: https://github.com/user-attachments/assets/3047425e-70c6-456b-802a-dc1cf114cd46
 [pearl]: https://github.com/user-attachments/assets/79c7baf1-9ed0-4211-bb5f-61a187ddfec6
-[myteam]: https://github.com/user-attachments/assets/862a95dd-b656-4821-ad67-f2e8fd0ab0e7
 [anvil]: https://github.com/user-attachments/assets/2d3d2bb7-e23a-4c68-a521-e4ab73e173c0
 [title]: https://github.com/user-attachments/assets/88c20c26-208d-477d-9fd5-f8684a2b5cd9
+[banneritem]: https://github.com/user-attachments/assets/d1713bb6-c195-4684-abab-bb038db22eb4
+[head]: https://github.com/user-attachments/assets/49d972cf-b38e-407a-bfda-4334a253ad85
+[chestplate]: https://github.com/user-attachments/assets/c2156f37-ab1b-4a0f-a629-805ed7dff40c
+
+
+
 
 
 
@@ -57,7 +62,7 @@ Robust Teams system to help your players safely protect and share their builds f
 
 # In-Game Menu Guide
 
-# Main Menu
+# ![][chestplate] Main Menu ![][chestplate]
 The Main Menu hosts a list of all teams on the server and has buttons to access the other Teams features.
 <p align="center">
 
@@ -73,20 +78,20 @@ The Territory Map shows nearby claims, represented by their team's banner. The m
      
 <img width="528" height="380" alt="image" src="https://github.com/user-attachments/assets/dc012b35-d3ee-497c-8d96-e06a10da554e" />
 
-
-You can also claim land directly from the Territory Map.
-
 <p align="center">
      
 <img width="548" height="152" alt="image" src="https://github.com/user-attachments/assets/df9cd5a2-d42e-4456-833c-9ef7dc19c79d" />
+
+<p align="center">
+You can also claim land directly from the Territory Map.
 
 
 ## ![][anvil] Create Team ![][anvil]
 
 
-# ![My Team][myteam]
+# ![][banneritem] My Team ![][banneritem]
 
-## Team Members
+## ![][head] Team Members ![][head]
 
 ## ![][pearl] Team Warps ![][pearl]
 
@@ -94,26 +99,18 @@ You can also claim land directly from the Territory Map.
 
 ## ![][sculk] Territory Power-Ups ![][sculk]
 Territory power-ups are special boosts that apply to all land claimed by a team. Each power-up can be toggled on or off
-#### ![][dragon] Dragon Warning ![][dragon]
-When an outsider steps onto your territory, they will be greeted with a loud dragon roar.
-#### ![][note] Silent Alarm ![][note]
-If a player from another team enters your territory, your team members will be privately notified.
-#### ![][blaze] Fireproof ![][blaze]
-Prevents fire from spreading on team territory.
-#### ![][jump] Jump Boost ![][jump]
-Gain permanent jump boost when on team territory.
-#### ![][carrot] Night Vision ![][carrot]
-Gain permanent night vision when on team territory.
-#### ![][chicken] Anti-Starvation ![][chicken]
-Entering team territory will restore hunger.
-#### ![][spawner] MobGuard ![][spawner]
-Prevents monsters from spawning on team territory.
-#### ![][apple] Healing ![][apple]
-Gain permanent regeneration when on team territory.
-#### ![][boots] Speed ![][boots]
-Gain permanent swiftness when on team territory.
-#### ![][sword] Strength ![][sword]
-Gain permanent strength when on team territory.
+| Power-Up | Icon | Description | Cost |
+| --- | --- | --- | --- |
+| Dragon Warning | ![][dragon] | When an outsider steps onto your territory, they will be greeted with a loud dragon roar. | 300 |
+| Silent Alarm | ![][note] | If a player from another team enters your territory, your team members will be privately notified. | 500 |
+| Fireproof | ![][blaze] | Prevents fire from spreading on team territory. | 800 |
+| MobGuard | ![][spawner] | Prevents monsters from spawning on team territory. | 1,000 |
+| Jump Boost | ![][jump] | Gain permanent jump boost when on team territory. | 1,500 |
+| Night Vision | ![][carrot] | Gain permanent night vision when on team territory. | 1,500 |
+| Anti-Starvation | ![][chicken] | Entering team territory will restore hunger. | 1,500 |
+| Healing | ![][apple] | Gain permanent regeneration when on team territory. | 1,500 |
+| Speed | ![][boots] | Gain permanent swiftness when on team territory. | 1,500 |
+| Strength | ![][sword] | Gain permanent strength when on team territory. | 1,500 |
 
 ### Team Settings
 #### Manage Team Appearance
