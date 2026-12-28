@@ -21,8 +21,9 @@
 
 
 
+
 ![PJ's Teams][title]
-Create Teams with your Friends to Claim Land, manage Ranks, and more!
+Robust Teams system to help your players safely protect and share their builds for better SMP communities.
 
 ## Features
 - Make teams with customizable names and banners
@@ -57,10 +58,31 @@ Create Teams with your Friends to Claim Land, manage Ranks, and more!
 # In-Game Menu Guide
 
 # Main Menu
+The Main Menu hosts a list of all teams on the server and has buttons to access the other Teams features.
+<p align="center">
 
-## Territory Map
+<img width="880" height="633" alt="image" src="https://github.com/user-attachments/assets/8dec29a2-5760-4e16-9ce1-b0c51cf4d649" />
 
-## Create Team
+
+## ![][map] Territory Map ![][map]
+The Territory Map shows nearby claims, represented by their team's banner. The map will rotate to match your player's orientation, so pay attention to the compass at the top!
+
+<p align="center">
+     
+<img width="528" height="380" alt="image" src="https://github.com/user-attachments/assets/7b549cff-f131-46e0-a29e-f9a7091a51c7" />
+     
+<img width="528" height="380" alt="image" src="https://github.com/user-attachments/assets/dc012b35-d3ee-497c-8d96-e06a10da554e" />
+
+
+You can also claim land directly from the Territory Map.
+
+<p align="center">
+     
+<img width="548" height="152" alt="image" src="https://github.com/user-attachments/assets/df9cd5a2-d42e-4456-833c-9ef7dc19c79d" />
+
+
+## ![][anvil] Create Team ![][anvil]
+
 
 # ![My Team][myteam]
 
