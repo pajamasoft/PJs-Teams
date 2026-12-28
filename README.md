@@ -17,6 +17,9 @@
 [banneritem]: https://github.com/user-attachments/assets/d1713bb6-c195-4684-abab-bb038db22eb4
 [head]: https://github.com/user-attachments/assets/49d972cf-b38e-407a-bfda-4334a253ad85
 [chestplate]: https://github.com/user-attachments/assets/c2156f37-ab1b-4a0f-a629-805ed7dff40c
+[settings]: https://github.com/user-attachments/assets/79acc97a-558f-437a-bef6-57fee13b5389
+[feather]: https://github.com/user-attachments/assets/13e60ed9-8a92-40aa-a105-18e0572d1682
+
 
 
 
@@ -87,9 +90,16 @@ You can also claim land directly from the Territory Map.
 
 
 ## ![][anvil] Create Team ![][anvil]
+If you do not currently have a team, there will be a ![][anvil] icon on the main Teams menu to create a team. Clicking on this icon will prompt you to type in your new team name in chat. After pressing enter, a new team will be created with a randomly generated banner. The **My Team** menu will open up automatically, and the ![][anvil] icon on the Main Menu will be replaced with the **My Team** icon.
 
+As the creator of a team, you will automatically assume the rank of **Captain**.
 
 # ![][banneritem] My Team ![][banneritem]
+This is the main menu for your own team. This is where you can view your team's members, warps, and other information. The Team Captain and ranks with the **Edit Team** permission will also see the ![][settings] icon, which will take you to the **Team Settings** menu.
+
+<p align="center">
+<img width="528" height="379" alt="image" src="https://github.com/user-attachments/assets/4b3d6130-516f-4d20-a881-c300f31451f8" />
+
 
 ## ![][head] Team Members ![][head]
 
@@ -112,9 +122,35 @@ Territory power-ups are special boosts that apply to all land claimed by a team.
 | Speed | ![][boots] | Gain permanent swiftness when on team territory. | 1,500 |
 | Strength | ![][sword] | Gain permanent strength when on team territory. | 1,500 |
 
-### Team Settings
-#### Manage Team Appearance
-#### Manage Ranks
+## ![][feather] Team Chat ![][feather]
+
+| Chat Mode | Who's Included | Appearance |
+| --- | --- | --- |
+| Global | All players on the server | Standard chat. |
+| Team | All team members | |
+| Private | All team members with the **Private Chat** permission | |
+
+## Team Settings
+### Manage Team Appearance
+### Team Ranks
+
+#### Permissions
+| Permission | Icon | Description |
+| --- | --- | --- |
+| Create Warp | | |
+| Create Town Warp | | |
+| Edit Town Warp | | |
+| Manage Warp | | |
+| Edit Team | | |
+| Remove Claim | | |
+| Claim | | |
+| Remove Members | | |
+| Invite Members | | |
+| Promote Members | | |
+| Toggle Power-Up | | |
+| Important Chat | | |
+| Silent Alarm | | |
+| Private Chat | | |
 
 
 ## Town Warps
