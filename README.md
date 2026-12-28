@@ -29,7 +29,11 @@
 [helmet]: https://github.com/user-attachments/assets/4e140c09-07e8-4938-ad27-f7a53aedbdc6
 [torch]: https://github.com/user-attachments/assets/0504b53a-f45e-417f-a155-a4c9d6ff4b09
 [redstone]: https://github.com/user-attachments/assets/ff728c18-c781-48f8-8cd9-e5cad2efd13f
-
+[bell]: https://github.com/user-attachments/assets/0faf6738-7ae1-4d3f-9bd7-9eb58a0de744
+[bluedye]: https://github.com/user-attachments/assets/f51d4155-5972-4ec8-aebb-dd6e34b902b1
+[ironhelmet]: https://github.com/user-attachments/assets/893d43c6-d0e1-4480-a3fd-75ca792d1641
+[book]: https://github.com/user-attachments/assets/45d76728-56db-4fac-b38a-70aeab8e7d79
+[nametag]: https://github.com/user-attachments/assets/9253e87d-e09a-4dc1-927d-28d88337925a
 
 
 ![PJ's Teams][title]
@@ -132,27 +136,49 @@ Territory power-ups are special boosts that apply to all land claimed by a team.
 | Team | All team members | |
 | Private | All team members with the **Private Chat** permission | |
 
-## Team Settings
-### Manage Team Appearance
-### Team Ranks
+## ![][settings] Team Settings ![][settings]
+
+### ![][bluedye] Manage Team Appearance ![][bluedye]
+There are three attributes you can customize about your team's appearance:
+1. Name ![][nametag]
+2. Description ![][book]
+3. Banner ![][banneritem]
+
+Members with team edit permission can change these values at any time. To change your team banner design, you must be able to craft it on your own.
+
+### ![][ironhelmet] Team Ranks ![][ironhelmet]
+Team Ranks are a way for team admins to organize their players based on team permissions and colored labels. Ranks can have the following custom attributes:
+| Attribute | Description |
+| --- | --- |
+| Name | Custom name in the menu and team chat |
+| Color | Custom color for rank name in menu and team chat |
+| Icon | Custom icon in the menu |
+| Permissions | Custom group of permissions per-rank |
+| Default Status | Whether or not this rank is the default rank for new members |
+
+#### Default Ranks
+| Rank | Description | Permissions |
+| --- | --- | --- |
+| Captain | Default rank for only the creator of the team | All permissions |
+| Member | Default rank for all members added to a team unless modified | No permissions |
 
 #### Permissions
 | Permission | Icon | Description |
 | --- | --- | --- |
-| Claim | ![][map] | |
-| Create Town Warp | ![][bell] | |
-| Create Warp | ![][ender] | |
-| Edit Team | ![][settings] | |
-| Edit Town Warp | ![][torch] | |
-| Important Chat | ![][redstone] | |
-| Invite Members | ![][boat] | |
-| Manage Warp | ![][portal] | |
-| Private Chat | ![][tripwire] | |
-| Promote Members | ![][helmet] | |
-| Remove Claim | ![][shovel] | |
-| Remove Members | ![][mangrove] | |
-| Silent Alarm | ![][note] | |
-| Toggle Power-Up | ![][repeater] | |
+| Claim | ![][map] | Allows claiming new land for the team |
+| Create Town Warp | ![][bell] | Allows creating a Town Warp on behalf of your team |
+| Create Warp | ![][ender] | Allows creating new Team Warps |
+| Edit Team | ![][settings] | Allows modifying team appearance |
+| Edit Town Warp | ![][torch] | Allows editing your Town Warp |
+| Important Chat | ![][redstone] | Messages sent in team chat will make a noise |
+| Invite Members | ![][boat] | Allows inviting others to join the team |
+| Manage Warp | ![][portal] | Allows modifying/deleting of Team Warps |
+| Private Chat | ![][tripwire] | Receive chats from the 'Private' chat mode |
+| Promote Members | ![][helmet] | Allows promoting members to any rank below their own |
+| Remove Claim | ![][shovel] | Allows unclaiming of team land |
+| Remove Members | ![][mangrove] | Allows removing members below their own rank |
+| Silent Alarm | ![][note] | This rank will receive notifications from the Silent Alarm power-up |
+| Toggle Power-Up | ![][repeater] | Allows toggling territory power-ups on and off |
 
 
 ## Town Warps
