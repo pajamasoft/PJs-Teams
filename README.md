@@ -170,10 +170,11 @@ Team Chat allows you to keep your chats private from other teams on the server. 
 | Private | All team members with the **Private Chat** permission | |
 
 ## ![][settings] Team Settings ![][settings]
-Team Settings is where you edit
+Team Settings is where you customize the attributes of your team.
 <p align="center">
 <img width="528" height="375" alt="image" src="https://github.com/user-attachments/assets/0020939f-cd93-4282-8fcd-02bf562fb9f5" />
 
+### Team Appearance ###
 There are three attributes you can customize about your team's appearance:
 | Attribute | Icon | Description |
 | --- | --- | --- |
@@ -186,14 +187,7 @@ Members with team edit permission can change these values at any time. To change
 
 
 ### ![][ironhelmet] Team Ranks ![][ironhelmet]
-Team Ranks are a way for team admins to organize their players based on team permissions and colored labels. Ranks can have the following custom attributes:
-| Attribute | Icon | Description |
-| --- | --- | --- |
-| Name | ![][nametag] | Custom name in the menu and team chat |
-| Color | Your rank color | Custom color for rank name in menu and team chat |
-| Icon | Your rank icon | Custom icon in the menu |
-| Permissions | ![][door] | Custom group of permissions per-rank |
-| Default Status | ![][leatherhat] | Whether or not this rank is the default rank for new members |
+Team Ranks are a way for team admins to organize their players based on team permissions and colored labels.
 
 <p align="center">
      <img width="528" height="383" alt="image" src="https://github.com/user-attachments/assets/e70b8288-579f-4399-819c-46a67339d258" />
@@ -201,10 +195,24 @@ Team Ranks are a way for team admins to organize their players based on team per
      Manage Ranks Menu
 
 ### 
+Ranks can have the following custom attributes:
+| Attribute | Icon | Description |
+| --- | --- | --- |
+| Name | ![][nametag] | Custom name in the menu and team chat |
+| Color | Your rank color | Custom color for rank name in menu and team chat |
+| Icon | Your rank icon | Custom icon in the menu |
+| Permissions | ![][door] | Custom group of permissions per-rank |
+| Default Status | ![][leatherhat] | Whether or not this rank is the default rank for new members |
 <p align="center">
      <img width="528" height="381" alt="image" src="https://github.com/user-attachments/assets/88a7a79a-57ab-4785-819e-f33d7fb553e3" />
+     
 <p align="center">
      Edit Ranks Menu
+
+<p align="center">
+<img width="657" height="375" alt="image" src="https://github.com/user-attachments/assets/41304c53-d7b8-4215-95b0-66caf6cfd6dc" />
+<p align="center">
+     Custom Rank with Icon
 
 
 #### Default Ranks
