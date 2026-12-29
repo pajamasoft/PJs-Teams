@@ -113,10 +113,26 @@ This is the main menu for your own team. This is where you can view your team's 
 ## ![][head] Team Members ![][head]
 This menu allows you to view and manage individual members. Team members with the proper permissions can use this menu to promote or remove members.
 <p align="center">
-<img width="1056" height="760" alt="image" src="https://github.com/user-attachments/assets/22104e75-3caf-419d-91eb-66356fe9ed07" />
+<img width="528" height="380" alt="image" src="https://github.com/user-attachments/assets/22104e75-3caf-419d-91eb-66356fe9ed07" />
 
 
 ## ![][pearl] Team Warps ![][pearl]
+Team Warps are shared warps that only your fellow teammates have access to. To create a warp, click on the ![][ender] icon while standing where the warp should be.
+
+Team Warps can only be created on team territory. If there is a Team Warp in a chunk that is unclaimed, the warp will be deleted. 
+
+<p align="center">
+<img width="570" height="378" alt="image" src="https://github.com/user-attachments/assets/e767f2b5-8769-4964-9a5c-c5e1d8929eeb" />
+<p align="center">
+     Default Team Warp
+
+<p align="center">
+<img width="572" height="380" alt="image" src="https://github.com/user-attachments/assets/520c8da6-45d5-43c3-b214-f46c58271694" />
+<p align="center">
+     Team Warp with Custom Name and Icon
+
+
+
 
 ## ![][map] Team Territory ![][map]
 The Team Territory menu lets you view and manage all of your team's claimed chunks. Each entry will show the coordinates of the chunk, as well as an icon based on the biome it is in. This menu can be used to claim/unclaim chunks, as well as to upgrade your team's maximum territory size.
@@ -125,7 +141,13 @@ The Team Territory menu lets you view and manage all of your team's claimed chun
 
 
 ## ![][sculk] Territory Power-Ups ![][sculk]
-Territory power-ups are special boosts that apply to all land claimed by a team. Each power-up can be toggled on or off
+Territory power-ups are special boosts that apply to all land claimed by a team. Each power-up can be toggled on or off by members with proper permissions.
+
+<p align="center">
+<img width="528" height="375" alt="image" src="https://github.com/user-attachments/assets/a22c91cd-2fe5-4610-9a6c-3b1d53e41d17" />
+<p align="center">
+     Territory Power-Ups Menu
+
 | Power-Up | Icon | Description | Cost |
 | --- | --- | --- | --- |
 | Dragon Warning | ![][dragon] | When an outsider steps onto your territory, they will be greeted with a loud dragon roar. | 300 |
