@@ -334,8 +334,12 @@ The Admin Menu allows you to configure PJ's Teams while in-game. There are only 
 | costPerAdditionalClaim | How much it costs members of a team to purchase more claims | 100 Emeralds | ❌ |
 | warpsPerNewMember | How many Team Warps a team will gain when a player is added | 1 | ✅ |
 
+<br><br>
+
 <p align="center">
 <img width="523" height="375" alt="image" src="https://github.com/user-attachments/assets/9bbdcdf2-b193-4d47-a921-0ab7cabbcafd" />
+<p align="center">
+     The Admin Menu may be expanded in the future
 
 <br><br>
 
