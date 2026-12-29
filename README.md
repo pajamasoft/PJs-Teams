@@ -49,6 +49,7 @@ Robust Teams system to help your players safely protect and share their builds f
 - Create shared Team Warps for all of your members to use
 - Unlock power-ups that apply to all of your team's land
 - Intuitive, feature-rich GUI for all players
+- BlueMap compatibility
 
 <br><br>
 
@@ -64,7 +65,7 @@ Robust Teams system to help your players safely protect and share their builds f
 ## Permissions
 | Permission | Description |
 | --- | --- |
-| pjteams.admin | Grants access to the in-game admin menu |
+| pjteams.admin | Grants access to the in-game admin menu. This is for server admins, not team admins. |
 
 <br><br>
 
@@ -277,11 +278,21 @@ Ranks can have the following custom attributes:
 <br><br>
 
 ## Town Warps
-Town Warps are a way to show
+Town Warps are a way to show off your team bases/towns to the rest of the server. This feature allows different groups to build wherever they want while staying connected to one another without worrying about griefers.
 <p align="center">
 <img width="570" height="382" alt="image" src="https://github.com/user-attachments/assets/f7b9ca71-02de-4d3c-b499-738bff7c13d4" />
 
 <br><br>
+
+Town Warps also work with BlueMap! When a Town Warp is created, a ![][bell] marker will appear denoting the Warp's location and name.
+
+<p align="center">
+<img width="395" height="404" alt="image" src="https://github.com/user-attachments/assets/bea9c86d-80e3-4a84-b218-fc30808199a1" />
+
+<p align="center">
+<img width="391" height="383" alt="image" src="https://github.com/user-attachments/assets/9dd914e6-7f1e-4f0c-bb56-b22959efe04b" />
+
+
 
 ## Compatibility with other PJ's plugins
 
