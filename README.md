@@ -170,8 +170,10 @@ Team Chat allows you to keep your chats private from other teams on the server. 
 | Private | All team members with the **Private Chat** permission | |
 
 ## ![][settings] Team Settings ![][settings]
+Team Settings is where you edit
+<p align="center">
+<img width="528" height="375" alt="image" src="https://github.com/user-attachments/assets/0020939f-cd93-4282-8fcd-02bf562fb9f5" />
 
-### ![][bluedye] Manage Team Appearance ![][bluedye]
 There are three attributes you can customize about your team's appearance:
 | Attribute | Icon | Description |
 | --- | --- | --- |
@@ -232,6 +234,9 @@ Team Ranks are a way for team admins to organize their players based on team per
 
 ## Town Warps
 Town Warps are a way to show
+<p align="center">
+<img width="570" height="382" alt="image" src="https://github.com/user-attachments/assets/f7b9ca71-02de-4d3c-b499-738bff7c13d4" />
+
 
 
 ## Compatibility with other PJ's plugins
