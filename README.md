@@ -40,7 +40,7 @@
 
 ![PJ's Teams][title]
 Robust Teams system to help your players safely protect and share their builds for better SMP communities.
-###### * No generative AI was used in the creation, design, or documentation of this project.
+###### * No generative AI was used in the development, design, or documentation of this project.
 
 ## Features
 - Make teams with customizable names and banners
@@ -249,7 +249,15 @@ Town Warps are a way to show
 
 ## Compatibility with other PJ's plugins
 
-### PJ's Enchants
-### PJ's Mechanics
-### PJ's Monsters
+### ![PJ's Enchants](https://github.com/pajamasoft/pjs-media/blob/main/images/title-small.png?raw=true)
+Custom enchantment effects introduced in PJ's Enchants are covered by the protection system in PJ's Teams:
+- Explosions, fire, and projectiles from enchantments will not destroy blocks on team land or harm animals
+#### * Requires at least version 2.2.2
+### ![PJ's Mechanics](https://github.com/pajamasoft/pjs-media/blob/main/images/pjmechanics.png?raw=true)
+Features introduced in PJ's Mechanics are covered by the protection system in PJ's Teams:
+- Team protection is immune to the new throwables added in PJ's Mechanics
+- You cannot use the smart harvest mechanic on other team's land
+#### * Requires at least version 2.0.1
+### ![PJ's Monsters](https://github.com/pajamasoft/pjs-media/blob/main/images/pjmon-title.png?raw=true)
+PJ's Monsters does not cause any conflicts with PJ's Teams
 
