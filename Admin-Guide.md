@@ -7,6 +7,8 @@
 # Server Admin Guide
 Guide for setup and configuration of PJ's Teams.
 
+<br><br>
+
 ## Installation
 PJ's Teams does not need any default setup and will work out of the box. Still, review this checklist to make sure things will function properly:
 1. Ensure your default world is still named "world". If you have changed it, update **mainWorldName** in **config.yml**
