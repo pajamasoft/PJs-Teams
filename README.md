@@ -50,6 +50,8 @@ Robust Teams system to help your players safely protect and share their builds f
 - Unlock power-ups that apply to all of your team's land
 - Intuitive, feature-rich GUI for all players
 
+<br><br>
+
 ## Commands
 | Command | Description |
 | --- | --- |
@@ -58,6 +60,13 @@ Robust Teams system to help your players safely protect and share their builds f
 | /teams accept | Accepts a pending Team invite that was sent to you |
 | /teams decline | Declines a pending Team invite that was sent to you |
 | /teams claim | Claim the chunk you are standing in |
+
+## Permissions
+| Permission | Description |
+| --- | --- |
+| pjteams.admin | Grants access to the in-game admin menu |
+
+<br><br>
 
 ## Quick-Start Guide
 ### 1. Create a Team
@@ -72,7 +81,11 @@ Robust Teams system to help your players safely protect and share their builds f
      - OR Go to **My Team > Team Territory** and click on the **Claim Current Territory** icon on the bottom
      - OR Type /teams claim
 
+<br><br>
+
 # In-Game Menu Guide
+
+<br><br>
 
 # ![][chestplate] Main Menu ![][chestplate]
 The Main Menu hosts a list of all teams on the server and has buttons to access the other Teams features.
@@ -80,6 +93,7 @@ The Main Menu hosts a list of all teams on the server and has buttons to access 
 <p align="center">
 <img width="587" height="422" alt="image" src="https://github.com/user-attachments/assets/8dec29a2-5760-4e16-9ce1-b0c51cf4d649" />
 
+<br><br>
 
 ## ![][map] Territory Map ![][map]
 The Territory Map shows nearby claims, represented by their team's banner. The map will rotate to match your player's orientation, so pay attention to the compass at the top!
@@ -97,11 +111,14 @@ The Territory Map shows nearby claims, represented by their team's banner. The m
 <p align="center">
 You can also claim land directly from the Territory Map.
 
+<br><br>
 
 ## ![][anvil] Create Team ![][anvil]
 If you do not currently have a team, there will be a ![][anvil] icon on the main Teams menu to create a team. Clicking on this icon will prompt you to type in your new team name in chat. After pressing enter, a new team will be created with a randomly generated banner. The **My Team** menu will open up automatically, and the ![][anvil] icon on the Main Menu will be replaced with the **My Team** icon.
 
 As the creator of a team, you will automatically assume the rank of **Captain**.
+
+<br><br>
 
 # ![][banneritem] My Team ![][banneritem]
 This is the main menu for your own team. This is where you can view your team's members, warps, and other information. The Team Captain and ranks with the **Edit Team** permission will also see the ![][settings] icon, which will take you to the **Team Settings** menu.
@@ -109,12 +126,14 @@ This is the main menu for your own team. This is where you can view your team's 
 <p align="center">
 <img width="528" height="379" alt="image" src="https://github.com/user-attachments/assets/4b3d6130-516f-4d20-a881-c300f31451f8" />
 
+<br><br>
 
 ## ![][head] Team Members ![][head]
 This menu allows you to view and manage individual members. Team members with the proper permissions can use this menu to promote or remove members.
 <p align="center">
 <img width="528" height="380" alt="image" src="https://github.com/user-attachments/assets/22104e75-3caf-419d-91eb-66356fe9ed07" />
 
+<br><br>
 
 ## ![][pearl] Team Warps ![][pearl]
 Team Warps are shared warps that only your fellow teammates have access to. To create a warp, click on the ![][ender] icon while standing where the warp should be.
@@ -131,14 +150,14 @@ Team Warps can only be created on team territory. If there is a Team Warp in a c
 <p align="center">
      Team Warp with Custom Name and Icon
 
-
-
+<br><br>
 
 ## ![][map] Team Territory ![][map]
 The Team Territory menu lets you view and manage all of your team's claimed chunks. Each entry will show the coordinates of the chunk, as well as an icon based on the biome it is in. This menu can be used to claim/unclaim chunks, as well as to upgrade your team's maximum territory size.
 <p align="center">
 <img width="732" height="372" alt="image" src="https://github.com/user-attachments/assets/7c059e2b-b97e-4863-860b-7f52727a351b" />
 
+<br><br>
 
 ## ![][sculk] Territory Power-Ups ![][sculk]
 Territory power-ups are special boosts that apply to all land claimed by a team. Each power-up can be toggled on or off by members with proper permissions.
@@ -161,6 +180,8 @@ Territory power-ups are special boosts that apply to all land claimed by a team.
 | Speed | ![][boots] | Gain permanent swiftness when on team territory. | 1,500 |
 | Strength | ![][sword] | Gain permanent strength when on team territory. | 1,500 |
 
+<br><br>
+
 ## ![][feather] Team Chat ![][feather]
 Team Chat allows you to keep your chats private from other teams on the server. You can cycle through different chat modes depending on who you want to see your messages.
 | Chat Mode | Who Can Receive Your Chats | Appearance |
@@ -169,10 +190,14 @@ Team Chat allows you to keep your chats private from other teams on the server. 
 | Team | All team members | |
 | Private | All team members with the **Private Chat** permission | |
 
+<br><br>
+
 ## ![][settings] Team Settings ![][settings]
 Team Settings is where you customize the attributes of your team.
 <p align="center">
 <img width="528" height="375" alt="image" src="https://github.com/user-attachments/assets/0020939f-cd93-4282-8fcd-02bf562fb9f5" />
+
+<br><br>
 
 ### Team Appearance ###
 There are three attributes you can customize about your team's appearance:
@@ -185,6 +210,7 @@ There are three attributes you can customize about your team's appearance:
 
 Members with team edit permission can change these values at any time. To change your team banner design, you must be able to craft it on your own.
 
+<br><br>
 
 ### ![][ironhelmet] Team Ranks ![][ironhelmet]
 Team Ranks are a way for team admins to organize their players based on team permissions and colored labels.
@@ -193,6 +219,8 @@ Team Ranks are a way for team admins to organize their players based on team per
      <img width="528" height="383" alt="image" src="https://github.com/user-attachments/assets/e70b8288-579f-4399-819c-46a67339d258" />
 <p align="center">
      Manage Ranks Menu
+
+<br><br>
 
 ### 
 Ranks can have the following custom attributes:
@@ -203,23 +231,30 @@ Ranks can have the following custom attributes:
 | Icon | Your rank icon | Custom icon in the menu |
 | Permissions | ![][door] | Custom group of permissions per-rank |
 | Default Status | ![][leatherhat] | Whether or not this rank is the default rank for new members |
+
+<br><br>
+
 <p align="center">
      <img width="528" height="381" alt="image" src="https://github.com/user-attachments/assets/88a7a79a-57ab-4785-819e-f33d7fb553e3" />
-     
 <p align="center">
      Edit Ranks Menu
+
+<br><br>
 
 <p align="center">
 <img width="657" height="375" alt="image" src="https://github.com/user-attachments/assets/41304c53-d7b8-4215-95b0-66caf6cfd6dc" />
 <p align="center">
      Custom Rank with Icon
 
+<br><br>
 
 #### Default Ranks
 | Rank | Description | Permissions |
 | --- | --- | --- |
 | Captain | Default rank for only the creator of the team | All permissions |
 | Member | Default rank for all members added to a team unless modified | No permissions |
+
+<br><br>
 
 #### Permissions
 | Permission | Icon | Description |
@@ -239,13 +274,14 @@ Ranks can have the following custom attributes:
 | Silent Alarm | ![][note] | This rank will receive notifications from the Silent Alarm power-up |
 | Toggle Power-Up | ![][repeater] | Allows toggling territory power-ups on and off |
 
+<br><br>
 
 ## Town Warps
 Town Warps are a way to show
 <p align="center">
 <img width="570" height="382" alt="image" src="https://github.com/user-attachments/assets/f7b9ca71-02de-4d3c-b499-738bff7c13d4" />
 
-
+<br><br>
 
 ## Compatibility with other PJ's plugins
 
