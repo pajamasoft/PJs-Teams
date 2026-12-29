@@ -63,11 +63,6 @@ Robust Teams system to help your players safely protect and share their builds f
 | /teams decline | Declines a pending Team invite that was sent to you |
 | /teams claim | Claim the chunk you are standing in |
 
-## Permissions
-| Permission | Description |
-| --- | --- |
-| pjteams.admin | Grants access to the in-game admin menu. This is for server admins, not team admins. |
-
 <br><br>
 
 ## Quick-Start Guide
@@ -94,15 +89,6 @@ The Main Menu hosts a list of all teams on the server and has buttons to access 
 
 <p align="center">
 <img width="587" height="422" alt="image" src="https://github.com/user-attachments/assets/8dec29a2-5760-4e16-9ce1-b0c51cf4d649" />
-
-<br><br>
-
-Server operators or administrators with the **pjteams.admin** permission will gain access to the **Admin Menu** icon in the Main Menu:
-
-<br><br>
-
-<p align="center">
-<img width="648" height="185" alt="image" src="https://github.com/user-attachments/assets/3c38c556-5f17-42f9-bef3-229b78333a83" />
 
 <br><br>
 
@@ -314,32 +300,6 @@ Town Warps also work with BlueMap! When a Town Warp is created, a ![][bell] mark
 
 <p align="center">
 <img width="391" height="383" alt="image" src="https://github.com/user-attachments/assets/9dd914e6-7f1e-4f0c-bb56-b22959efe04b" />
-
-<br><br>
-
-## Admin Menu
-The Admin Menu allows you to configure PJ's Teams while in-game. There are only a few configuration options currently available, and some can only be modified in the plugin's **config.yml**.
-
-| Configuration Option | Description | Default Value | Editable in GUI |
-| --- | --- | --- | --- |
-| enableChatModeration | Enables viewing of other teams' Team and Private chats | false | ✅ |
-| maxNumTeams | Maximum number of teams the server will allow | Unlimited | ✅ |
-| maxRanksPerTeam | Maximum number of ranks a team is allowed to create | 9 | ❌ |
-| maxMembersPerTeam | Maximum number of players a team can have | 24 | ✅ |
-| startingNumberOfClaims | Number of claims a team gets before adding any members | 9 | ✅ |
-| maxClaimsPerTeam | Max number of claims a team can gain by inviting new members or purchasing upgrades | 256 Chunks | ✅ |
-| claimsPerNewMember | Number of new available claims a team will gain when a new player joins | 9 | ✅ |
-| mainWorldName | World name that the plugin will use for claims and BlueMap | "world" | ❌ |
-| startingNumberOfWarps | How many Team Warps a team starts with when created | 3 | ✅ |
-| costPerAdditionalClaim | How much it costs members of a team to purchase more claims | 100 Emeralds | ❌ |
-| warpsPerNewMember | How many Team Warps a team will gain when a player is added | 1 | ✅ |
-
-<br><br>
-
-<p align="center">
-<img width="523" height="375" alt="image" src="https://github.com/user-attachments/assets/9bbdcdf2-b193-4d47-a921-0ab7cabbcafd" />
-<p align="center">
-     The Admin Menu may be expanded in the future
 
 <br><br>
 
