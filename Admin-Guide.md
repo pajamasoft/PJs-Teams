@@ -12,7 +12,7 @@ Guide for setup and configuration of PJ's Teams.
 ## Permissions
 | Permission | Description |
 | --- | --- |
-| pjteams.admin | Grants access to the in-game admin menu. This is for server admins, not team admins. |
+| pjteams.admin | Grants access to the in-game admin menu. Server operators do not need this permission. |
 
 <br><br>
 
