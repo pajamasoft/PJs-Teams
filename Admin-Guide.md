@@ -3,8 +3,6 @@
 
 
 ![PJ's Teams][title]
-Robust Teams system to help your players safely protect and share their builds for better SMP communities.
-###### * No generative AI was used in the development, design, or documentation of this project.
 
 # Server Admin Guide #
 Guide for setup and configuration of PJ's Teams.
