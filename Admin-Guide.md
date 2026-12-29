@@ -54,22 +54,8 @@ The Admin Menu allows you to configure PJ's Teams while in-game. There are only 
 <br><br>
 
 ## Compatibility with other PJ's plugins
+If you are using my other plugins, be sure to use the following versions to ensure the Teams protection system properly blocks any kind of griefing:
+-  PJ's Enchants, v2.2.2 or higher
+-  PJ's Mechanics, v2.0.1 or higher
 
-### ![PJ's Enchants](https://github.com/pajamasoft/pjs-media/blob/main/images/title-small.png?raw=true)
-Custom enchantment effects introduced in PJ's Enchants are covered by the protection system in PJ's Teams:
-- Explosions, fire, and projectiles from enchantments will not destroy blocks on team land or harm animals
-#### * Requires at least version 2.2.2
-
-<br><br>
-
-### ![PJ's Mechanics](https://github.com/pajamasoft/pjs-media/blob/main/images/pjmechanics.png?raw=true)
-Features introduced in PJ's Mechanics are covered by the protection system in PJ's Teams:
-- Team protection is immune to the new throwables added in PJ's Mechanics
-- You cannot use the smart harvest mechanic on other team's land
-#### * Requires at least version 2.0.1
-
-<br><br>
-
-### ![PJ's Monsters](https://github.com/pajamasoft/pjs-media/blob/main/images/pjmon-title.png?raw=true)
-PJ's Monsters does not cause any conflicts with PJ's Teams
 
