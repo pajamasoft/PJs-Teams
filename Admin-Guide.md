@@ -4,8 +4,12 @@
 
 ![PJ's Teams][title]
 
-# Server Admin Guide #
+# Server Admin Guide
 Guide for setup and configuration of PJ's Teams.
+
+## Installation
+PJ's Teams does not need any default setup and will work out of the box. Still, review this checklist to make sure things will function properly:
+1. Ensure your default world is still named "world". If you have changed it, update **mainWorldName** in **config.yml**
 
 <br><br>
 
@@ -15,9 +19,7 @@ Guide for setup and configuration of PJ's Teams.
 | pjteams.admin | Grants access to the in-game admin menu. Server operators do not need this permission. |
 
 <br><br>
-
-Server operators or administrators with the **pjteams.admin** permission will gain access to the **Admin Menu** icon in the Main Menu:
-
+As an admin, you will gain access to the **Admin Menu** icon on the Teams Main Menu:
 <br><br>
 
 <p align="center">
