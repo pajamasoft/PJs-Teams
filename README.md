@@ -71,18 +71,23 @@ PJ's Teams was created to help players on community SMP servers easily keep thei
 
 <br><br>
 
-## Quick-Start Guide
-### 1. Create a Team
+# Quick-Start Guide
+## 1. Create a Team
 - Open the Teams Main Menu with /teams
 - Click on the ![][anvil] icon to initiate team creation
 - Type the name of your new Team in chat
 
-### 2. Claim your Territory
+## 2. Claim your Territory
 - Physically stand in a chunk you want to claim (Press **F3+G** to view chunk borders)
 - Claim the chunk in any of these three ways:
      - Go to the **Territory Map** and click on your **character icon**
      - OR Go to **My Team > Team Territory** and click on the **Claim Current Territory** icon on the bottom
      - OR Type /teams claim
+
+<br><br>
+
+# Admin Guide
+If you are a server administrator and want to see how you can customize PJ's Teams, see the [Admin Guide here](https://github.com/pajamasoft/PJs-Teams/blob/main/Admin-Guide.md)
 
 <br><br>
 
