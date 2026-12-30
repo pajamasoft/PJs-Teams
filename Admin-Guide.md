@@ -4,9 +4,13 @@
 
 ![PJ's Teams][title]
 
+<div align="center">
+     
 # Server Admin Guide
 Guide for setup and configuration of PJ's Teams.
 
+<div align="left">
+     
 <br><br>
 
 ## Installation
