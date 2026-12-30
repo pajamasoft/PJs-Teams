@@ -45,6 +45,8 @@ Robust Teams system to help your players safely protect and share their builds f
 ## Why PJ's Teams?
 PJ's Teams was created to help players on community SMP servers easily keep their builds and belongings safe while still keeping everyone connected. PJ's Teams brings a very robust in-game UI and protection system to SMP servers with wide customization options accessible to all players.
 
+<br><br>
+
 ## Features
 - Make teams with customizable names and banners
 - Claim land for your team to protect it from griefing, theft, or harm to pets
