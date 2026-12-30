@@ -42,6 +42,8 @@
 Robust Teams system to help your players safely protect and share their builds for better SMP communities.
 ###### * No generative AI was used in the development, design, or documentation of this project.
 
+<br><br>
+
 ## Why PJ's Teams?
 PJ's Teams was created to help players on community SMP servers easily keep their builds and belongings safe while still keeping everyone connected. PJ's Teams brings a very robust in-game UI and protection system to SMP servers with wide customization options accessible to all players.
 
@@ -154,6 +156,13 @@ This menu allows you to view and manage individual members. Team members with th
 <img width="528" height="380" alt="image" src="https://github.com/user-attachments/assets/22104e75-3caf-419d-91eb-66356fe9ed07" />
 
 <br><br>
+
+<p align="center">
+<img width="525" height="318" alt="image" src="https://github.com/user-attachments/assets/e43f26d9-a546-4959-8b4e-4871f43c7b1d" />
+<p align="center">
+     Managing Team Members
+
+
 
 ## ![][pearl] Team Warps ![][pearl]
 Team Warps are shared warps that only your fellow teammates have access to. To create a warp, click on the ![][ender] icon while standing where the warp should be.
