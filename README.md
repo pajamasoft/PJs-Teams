@@ -314,14 +314,14 @@ Town Warps also work with BlueMap! When a Town Warp is created, a ![][bell] mark
 
 ## Compatibility with other PJ's plugins
 
-### ![PJ's Enchants](https://github.com/pajamasoft/pjs-media/blob/main/images/title-small.png?raw=true)
+### [![PJ's Enchants](https://github.com/pajamasoft/pjs-media/blob/main/images/title-small.png?raw=true)](https://modrinth.com/plugin/pjs-enchants)
 Custom enchantment effects introduced in PJ's Enchants are covered by the protection system in PJ's Teams:
 - Explosions, fire, and projectiles from enchantments will not destroy blocks on team land or harm animals
 #### * Requires at least version 2.2.2
 
 <br><br>
 
-### ![PJ's Mechanics](https://github.com/pajamasoft/pjs-media/blob/main/images/pjmechanics.png?raw=true)
+### [![PJ's Mechanics](https://github.com/pajamasoft/pjs-media/blob/main/images/pjmechanics.png?raw=true)](https://modrinth.com/plugin/pjs-mechanics)
 Features introduced in PJ's Mechanics are covered by the protection system in PJ's Teams:
 - Team protection is immune to the new throwables added in PJ's Mechanics
 - You cannot use the smart harvest mechanic on other team's land
@@ -329,7 +329,7 @@ Features introduced in PJ's Mechanics are covered by the protection system in PJ
 
 <br><br>
 
-### ![PJ's Monsters](https://github.com/pajamasoft/pjs-media/blob/main/images/pjmon-title.png?raw=true)
+### [![PJ's Monsters](https://github.com/pajamasoft/pjs-media/blob/main/images/pjmon-title.png?raw=true)](https://modrinth.com/plugin/pjs-monsters)
 PJ's Monsters does not cause any conflicts with PJ's Teams
 
 
