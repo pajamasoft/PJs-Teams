@@ -42,11 +42,15 @@
 Robust Teams system to help your players safely protect and share their builds for better SMP communities.
 ###### * No generative AI was used in the development, design, or documentation of this project.
 
+## Why PJ's Teams?
+PJ's Teams was created to help players on community SMP servers easily keep their builds and belongings safe while still keeping everyone connected. PJ's Teams brings a very robust in-game UI and protection system to SMP servers with wide customization options accessible to all players.
+
 ## Features
 - Make teams with customizable names and banners
 - Claim land for your team to protect it from griefing, theft, or harm to pets
 - Create custom ranks unique to your team and customize rank permissions
-- Create shared Team Warps for all of your members to use
+- Create shared **Team Warps** for all of your members to use
+- Create public **Town Warps** 
 - Unlock power-ups that apply to all of your team's land
 - Intuitive, feature-rich GUI for all players
 - **Emerald-based economy for purchasing more land, power-ups, and more**
@@ -79,6 +83,9 @@ Robust Teams system to help your players safely protect and share their builds f
      - OR Type /teams claim
 
 <br><br>
+
+# Claim Rules
+The goal of PJ's Teams is to create safe community servers by providing absolute protection of your builds, items, and mobs within your territory. 
 
 # In-Game Menu Guide
 
@@ -323,3 +330,16 @@ Features introduced in PJ's Mechanics are covered by the protection system in PJ
 ### ![PJ's Monsters](https://github.com/pajamasoft/pjs-media/blob/main/images/pjmon-title.png?raw=true)
 PJ's Monsters does not cause any conflicts with PJ's Teams
 
+
+## More About The Project
+I grew up playing on tons of Minecraft servers that used the legendary Factions plugin. While I enjoyed the competitive aspects of it, it didn't exactly fit on a more collaborative community SMP server. I wanted a bit of a modern lift to the old Factions plugin and the ability to log off at the end of the day with peace of mind that my stuff was going to be there when I logged back on the next day.
+
+Back in 2020, I started developing a plugin that would serve as a central SMP server plugin. I kept adding features to this plugin over the years until it was far too big to ever release on its own and made far more sense to break up into smaller plugins that hooked into each other. One of these features was the **Teams** feature.
+
+I had put work into the Teams feature from time to time over the last 3-4 years, using it on my own seasonal SMP with friends. It was quite a beloved feature and felt like a great one to release standalone, so I spent the last week during the holiday season to fully separate it, patch it up, add a few features (Team Ranks, Admin Menu), and write up this documentation.
+
+## Future Work
+I still have a lot of ideas to expand PJ's Teams. Some features you may look forward to include:
+- More robust rules around grouping of land claiming to prevent abuse of single-chunk claims
+- Per-chunk permissions to let team admins have more control over their territory
+- Better Team Level system
