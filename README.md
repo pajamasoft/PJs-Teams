@@ -304,7 +304,7 @@ Ranks can have the following custom attributes:
 
 <br><br>
 
-## Town Warps
+## ![][bell] Town Warps ![][bell]
 Town Warps are a way to show off your team bases/towns to the rest of the server. This feature allows different groups to build wherever they want while staying connected to one another without worrying about griefers.
 <p align="center">
 <img width="570" height="382" alt="image" src="https://github.com/user-attachments/assets/f7b9ca71-02de-4d3c-b499-738bff7c13d4" />
