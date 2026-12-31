@@ -54,7 +54,8 @@ PJ's Teams was created to help players on community SMP servers easily keep thei
 - **Emerald-based economy for purchasing more land, power-ups, and more**
 - Create custom ranks unique to your team and customize rank permissions
 - Create shared **Team Warps** for all of your members to use
-- Create public **Town Warps** 
+- Create public **Town Warps**
+- Private Team Chat modes
 - Unlock power-ups that apply to all of your team's land
 - Intuitive, feature-rich GUI for all players
 - BlueMap compatibility
