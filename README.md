@@ -40,26 +40,25 @@
 
 ![PJ's Teams][title]
 Robust Teams system to help your players safely protect and share their builds for better SMP communities.
-###### * No generative AI was used in the development, design, or documentation of this project.
+_* No generative AI was used in the development, design, or documentation of this project._
 
-<br><br>
+## 
 
 ## Why PJ's Teams?
 PJ's Teams was created to help players on community SMP servers easily keep their builds and belongings safe while still keeping everyone connected. PJ's Teams brings a very robust in-game UI and protection system to SMP servers with wide customization options accessible to all players.
 
-<br><br>
-
 ## Features
 - Make teams with customizable names and banners
 - Claim land for your team to protect it from griefing, theft, or harm to pets
+- **Emerald-based economy for purchasing more land, power-ups, and more**
 - Create custom ranks unique to your team and customize rank permissions
 - Create shared **Team Warps** for all of your members to use
 - Create public **Town Warps** 
 - Unlock power-ups that apply to all of your team's land
 - Intuitive, feature-rich GUI for all players
-- **Emerald-based economy for purchasing more land, power-ups, and more**
 - BlueMap compatibility
 
+##
 <br><br>
 
 ## Commands
@@ -361,4 +360,5 @@ I had put work into the Teams feature from time to time over the last 3-4 years,
 I still have a lot of ideas to expand PJ's Teams. Some features you may look forward to include:
 - More robust rules around grouping of land claiming to prevent abuse of single-chunk claims
 - Per-chunk permissions to let team admins have more control over their territory
-- Better Team Level system
+- Better Team Leveling system
+- Add Vault support 
