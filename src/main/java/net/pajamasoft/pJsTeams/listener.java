@@ -1185,12 +1185,11 @@ public class listener implements Listener {
 
     @EventHandler
     public void onProjectileLaunch(ProjectileLaunchEvent e) {
-        if (!(e.getEntity().getShooter() instanceof Player))
-            return;
-        Player p = (Player) e.getEntity().getShooter();
-        Chunk c = e.getLocation().getChunk();
-        if (!teams.canModifyChunk(p, c))
-            e.setCancelled(true);
+        if (e.getEntity().getShooter() instanceof Player p) {
+            Chunk c = e.getLocation().getChunk();
+            if (!teams.canModifyChunk(p, c))
+                e.setCancelled(true);
+        }
     }
 
     @EventHandler
@@ -1205,8 +1204,8 @@ public class listener implements Listener {
             }
         }
 
-        if(e.getHitEntity() instanceof LivingEntity && proj instanceof Snowball) {
-            LivingEntity ent = (LivingEntity) e.getHitEntity();
+        // Block all projectiles in claim with unknown source
+        if(e.getHitEntity() instanceof LivingEntity ent) {
             if (!teams.canModifyChunk(ent.getChunk())) {
                 e.setCancelled(true);
                 return;
@@ -1230,14 +1229,12 @@ public class listener implements Listener {
 
     @EventHandler
     public void onPotion(PotionSplashEvent e){
-        if(!(e.getPotion().getShooter() instanceof Player))
-            return;
+        if(e.getPotion().getShooter() instanceof Player p) {
+            Chunk c = e.getEntity().getChunk();
 
-        Player p = (Player)e.getPotion().getShooter();
-        Chunk c = e.getEntity().getChunk();
-
-        if(!teams.canModifyChunk(p,c))
-            e.setCancelled(true);
+            if (!teams.canModifyChunk(p, c))
+                e.setCancelled(true);
+        }
     }
 
     @EventHandler
