@@ -95,6 +95,11 @@ If you are a server administrator and want to see how you can customize PJ's Tea
 
 # Claim Rules
 The goal of PJ's Teams is to create safe community servers by providing absolute protection of your builds, items, and mobs within your territory. 
+- No interaction from outside players such as opening doors, chests, etc
+- TNT is fully disabled within protected territory and TNT won't explode near the border of claimed/unclaimed land
+- Creeper explosions are fully disabled within protected territory and won't damage pets or item frames
+- Lava/water cannot flow into team territory
+- Pistons cannot grab blocks across territory borders
 
 # In-Game Menu Guide
 
