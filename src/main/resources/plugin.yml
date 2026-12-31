@@ -1,0 +1,14 @@
+name: PJsTeams
+version: '${version}'
+
+main: net.pajamasoft.pJsTeams.PJsTeams
+api-version: 26.4
+load: POSTWORLD
+authors: [ pajamasoft ]
+description: PJ's Teams
+softdepend: [PJsComputers, BlueMap]
+commands:
+  teams:
+    description: Main command for PJ's Teams
+    usage: /teams
+    aliases: [team,pjt]
