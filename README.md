@@ -40,6 +40,7 @@
 
 ![PJ's Teams][title]
 Robust Teams system to help your players safely protect and share their builds for better SMP communities.
+
 _* No generative AI was used in the development, design, or documentation of this project._
 
 ## 
