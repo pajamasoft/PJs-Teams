@@ -331,7 +331,7 @@ Town Warps also work with BlueMap! When a Town Warp is created, a ![][bell] mark
 ### [![PJ's Enchants](https://github.com/pajamasoft/pjs-media/blob/main/images/title-small.png?raw=true)](https://modrinth.com/plugin/pjs-enchants)
 Custom enchantment effects introduced in PJ's Enchants are covered by the protection system in PJ's Teams:
 - Explosions, fire, and projectiles from enchantments will not destroy blocks on team land or harm animals
-#### * Requires at least version 2.2.2
+_* Requires at least version 2.2.2_
 
 <br><br>
 
@@ -339,13 +339,14 @@ Custom enchantment effects introduced in PJ's Enchants are covered by the protec
 Features introduced in PJ's Mechanics are covered by the protection system in PJ's Teams:
 - Team protection is immune to the new throwables added in PJ's Mechanics
 - You cannot use the smart harvest mechanic on other team's land
-#### * Requires at least version 2.0.1
+_*Requires at least version 2.0.1_
 
 <br><br>
 
 ### [![PJ's Monsters](https://github.com/pajamasoft/pjs-media/blob/main/images/pjmon-title.png?raw=true)](https://modrinth.com/plugin/pjs-monsters)
 PJ's Monsters does not cause any conflicts with PJ's Teams
 
+<br><br>
 
 ## More About The Project
 I grew up playing on tons of Minecraft servers that used the legendary Factions plugin. While I enjoyed the competitive aspects of it, it didn't exactly fit on a more collaborative community SMP server. I wanted a bit of a modern lift to the old Factions plugin and the ability to log off at the end of the day with peace of mind that my stuff was going to be there when I logged back on the next day.
@@ -353,6 +354,8 @@ I grew up playing on tons of Minecraft servers that used the legendary Factions 
 Back in 2020, I started developing a plugin that would serve as a central SMP server plugin. I kept adding features to this plugin over the years until it was far too big to ever release on its own and made far more sense to break up into smaller plugins that hooked into each other. One of these features was the **Teams** feature.
 
 I had put work into the Teams feature from time to time over the last 3-4 years, using it on my own seasonal SMP with friends. It was quite a beloved feature and felt like a great one to release standalone, so I spent the last week during the holiday season to fully separate it, patch it up, add a few features (Team Ranks, Admin Menu), and write up this documentation.
+
+<br><br>
 
 ## Future Work
 I still have a lot of ideas to expand PJ's Teams. Some features you may look forward to include:
