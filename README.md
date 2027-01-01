@@ -108,7 +108,7 @@ The goal of PJ's Teams is to create safe community servers by providing absolute
 
 <br><br>
 
-# ![][chestplate] Main Menu ![][chestplate]
+## ![][chestplate] Main Menu ![][chestplate]
 The Main Menu hosts a list of all teams on the server and has buttons to access the other Teams features.
 
 <p align="center">
