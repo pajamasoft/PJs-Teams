@@ -102,6 +102,8 @@ The goal of PJ's Teams is to create safe community servers by providing absolute
 - Lava/water cannot flow into team territory
 - Pistons cannot grab blocks across territory borders
 
+<br><br>
+
 # In-Game Menu Guide
 
 <br><br>
