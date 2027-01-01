@@ -373,4 +373,5 @@ I still have a lot of ideas to expand PJ's Teams. Some features you may look for
 - More robust rules around grouping of land claiming to prevent abuse of single-chunk claims
 - Per-chunk permissions to let team admins have more control over their territory
 - Better Team Leveling system
-- Add Vault support 
+- Add Vault support
+- Add the ability to claim any available chunk on the Territory Map
